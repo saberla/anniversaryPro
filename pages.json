@@ -1,0 +1,75 @@
+{
+	"pages": [
+		// {
+		// 	"path": "pages/index1/index1",
+		// 	"style": {
+		// 		"navigationBarTitleText": "纪念日"
+		// 	}
+		// },
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "纪念日"
+			}
+		},
+		{
+			"path": "pages/memory/memory",
+			"style": {
+				"navigationBarTitleText": "回忆录"
+			}
+		},
+		{
+			"path": "pages/video/video",
+			"style": {
+				"navigationBarTitleText": "视频走廊"
+			}
+		},
+		{
+			"path": "pages/baby/baby",
+			"style": {
+				"navigationBarTitleText": "宝宝来了"
+			}
+		},
+		{
+			"path": "pages/tools/tools",
+			"style": {
+				"navigationBarTitleText": "小工具"
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#999",
+		"selectedColor": "#b3416d",
+		"list": [{
+				"pagePath": "pages/memory/memory",
+				"text": "回忆录",
+				"iconPath": "static/tab/memory.png",
+				"selectedIconPath": "static/tab/memory-active.png"
+			},
+			{
+				"pagePath": "pages/video/video",
+				"text": "视频走廊",
+				"iconPath": "static/tab/video.png",
+				"selectedIconPath": "static/tab/video-active.png"
+			},
+			{
+				"pagePath": "pages/baby/baby",
+				"text": "宝宝来了",
+				"iconPath": "static/tab/us.png",
+				"selectedIconPath": "static/tab/us-active.png"
+			},
+			{
+				"pagePath": "pages/tools/tools",
+				"text": "小工具",
+				"iconPath": "static/tab/tool.png",
+				"selectedIconPath": "static/tab/tool-active.png"
+			}
+		]
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "纪念日",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	}
+}
